@@ -1,0 +1,64 @@
+/* Legal pages: the same ocean and typography as the homepage. */
+.legal-page #ocean { opacity: .58; }
+.legal-page main {
+  display: block;
+  padding: 20px 5% clamp(48px, 8vw, 100px);
+  min-height: 0;
+}
+.legal {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 64px);
+  background: rgba(4, 10, 18, .86);
+  border: 1px solid #8abfc224;
+  border-radius: 4px;
+  color: #c6d7dc;
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.legal .back {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: var(--muted);
+  font: 12px/1.5 var(--mono);
+}
+.legal .back:hover { color: var(--mint); }
+.legal .legal-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 32px; }
+.legal .legal-top .back { margin-bottom: 0; }
+.legal .langswitch { margin: 0; font: 12px/1.5 var(--mono); letter-spacing: .08em; color: var(--muted); }
+.legal .langswitch a { color: var(--muted); text-decoration: none; }
+.legal .langswitch a:hover { color: var(--mint); }
+.legal .langswitch [aria-current] { color: var(--mint); }
+.legal .note { margin-top: 40px; font-size: 13px; color: var(--muted); }
+.legal .kicker { margin: 0; }
+.legal h1 {
+  font: 600 clamp(27px, 5.5vw, 60px)/1.12 var(--sans);
+  letter-spacing: -.055em;
+  margin: 16px 0 32px;
+}
+.legal h2 {
+  margin: 36px 0 12px;
+  padding-top: 20px;
+  border-top: 1px solid #a2d8d026;
+  color: #e6f1f3;
+  font-size: clamp(17px, 2.5vw, 21px);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+.legal h3 { color: #a5dfd3; font: 600 15px/1.5 var(--sans); margin: 26px 0 8px; }
+.legal p, .legal address, .legal ul { margin: 0 0 16px; }
+.legal address { font-style: normal; }
+.legal ul { padding-left: 22px; }
+.legal li { margin-bottom: 8px; }
+.legal li::marker { color: var(--mint); }
+.legal p a, .legal address a { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+.legal-page footer [aria-current="page"] { color: var(--mint); }
+.legal-page footer nav { flex-wrap: wrap; }
+@media (max-width: 520px) {
+  .legal-page main { padding-inline: 4%; }
+  .legal { padding: 22px 16px; font-size: 15px; }
+  .legal-page footer { gap: 14px; }
+}
