@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="p" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#5ff3d6"/>
+      <stop offset="0.45" stop-color="#14a89a"/>
+      <stop offset="1" stop-color="#1747b8"/>
+    </radialGradient>
+  </defs>
+  <!-- Planet mit Ring: Pfauenfarben, abstrahiert -->
+  <g transform="rotate(-24 32 32)">
+    <path d="M6 32 A26 9 0 0 1 58 32" fill="none" stroke="#e4b65c" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <circle cx="32" cy="32" r="15" fill="url(#p)"/>
+  <g transform="rotate(-24 32 32)">
+    <path d="M58 32 A26 9 0 0 1 6 32" fill="none" stroke="#e4b65c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
